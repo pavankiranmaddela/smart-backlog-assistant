@@ -1,0 +1,15 @@
+Sprint Planning Meeting Notes
+Date: 2026-06-01
+Attendees: Priya (PM), Raj (Eng Lead), Meera (Backend), Owen (Frontend), Sara (QA)
+
+1. Support team reported a spike in tickets about customers unable to pay with Apple Pay during checkout. Several customers abandoned their cart. Raj suggested we prioritize Apple Pay support for iOS Safari users this sprint, since it's a quick win using the existing Stripe SDK.
+
+2. Security flagged that the login API has seen a rise in brute-force attempts over the last week. Meera proposed adding rate limiting (max 5 attempts per IP per 10 minutes) and a temporary account lockout with an email notification after repeated failures.
+
+3. Sara mentioned several customers have asked for the ability to request a refund directly from their order history page instead of emailing support. Currently refunds are handled manually by the support team. We'd want a self-service refund request flow that creates an approval task for support.
+
+4. Owen raised that the monthly revenue dashboard widget is now blocked on a decision about which charting library to use; he wants to use Recharts since it's already a dependency elsewhere in the admin app.
+
+5. Priya noted client feedback from TechCorp asking for bulk CSV export of their order history for their own reporting and reconciliation needs. This is becoming a recurring ask from enterprise accounts.
+
+6. Action item: Raj will spike on whether the checkout performance issue is related to the new Apple Pay payment sheet rendering.
